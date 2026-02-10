@@ -24,4 +24,6 @@ private:
     std::size_t _size;
 };
 
+#include "Array.hpp"
+
 #endif
