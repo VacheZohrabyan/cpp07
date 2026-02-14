@@ -22,6 +22,4 @@ void iter(const type* arg1, const type_length length, void (*func)(const type&))
         func(arg1[i]);
 }
 
-#include "iter.hpp"
-
 #endif
